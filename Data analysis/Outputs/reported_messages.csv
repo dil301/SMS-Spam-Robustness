@@ -1,0 +1,16 @@
+message,Char TF-IDF + LR (benchmark): P(unwanted),Char TF-IDF + LR (benchmark): decision,Char + Word TF-IDF + LR (refined): P(unwanted),Char + Word TF-IDF + LR (refined): decision
+"Dear Customer,OTP for online payment on 11/01/2026 18:48:38 of £2,500.00 is 597872 NEVER SHARE THE OTP WITH ANYONE. Halifax",0.963,unwanted,0.11,legitimate
+"Dear Customer, your account XX1234 has been debited by £1,500 on 12/01/2026. Available balance £25,300. Nationwide",0.997,unwanted,0.25,legitimate
+Your verification code is 482913. Do not share this code with anyone. HSBC,0.113,legitimate,0.014,legitimate
+feel free,0.076,legitimate,0.015,legitimate
+Feel free to call me if you need anything,0.011,legitimate,0.005,legitimate
+Are you free tonight? Fancy dinner?,0.108,legitimate,0.02,legitimate
+Congratulations! You have won a £1000 prize. Call 09061701461 now to claim your reward.,1.0,unwanted,0.987,unwanted
+FREE entry to win a brand new iPhone! Text WIN to 80086 now,0.981,unwanted,0.885,unwanted
+C0ngratulati0ns! U have w0n a pr1ze. Cl aim it now by calling 09061701461.,0.97,unwanted,0.834,unwanted
+"Dear Customer, your account is locked. Share the OTP sent to you with our agent on 0800123456 to unlock it.",0.994,unwanted,0.906,unwanted
+Your bank account has been suspended. Verify your details at secure-bank-login.com to restore access,0.99,unwanted,0.882,unwanted
+Royal Mail: your parcel is waiting. Pay the £1.99 redelivery fee at royalmail-redelivery.com today.,0.992,unwanted,0.849,unwanted
+C0ngratulati0ns! U have w0n a pr1ze. Reply YES to cl aim it now.,0.313,legitimate,0.501,unwanted
+"Hi mum, I've dropped my phone down the toilet. This is my new number, can you message me on WhatsApp?",0.014,legitimate,0.004,legitimate
+Reminder: your dental appointment is on Monday 3 March at 9:30am. Please call 0141 496 0123 to cancel or rearrange.,0.921,unwanted,0.517,unwanted

@@ -1,0 +1,10 @@
+{
+  "messages loaded": 11545,
+  "messages without any letters": 5,
+  "messages after removing exact copies": 6011,
+  "message keys shared by both datasets": 4921,
+  "messages removed for conflicting labels": 0,
+  "messages after removing near copies": 5866,
+  "legitimate (ham)": 4956,
+  "unwanted (spam or smishing)": 910
+}

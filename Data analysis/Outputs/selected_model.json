@@ -1,0 +1,1 @@
+{"selected_model": "Char TF-IDF + LR", "fpr_limit": 0.01, "prototype_model": "Char + Word TF-IDF + LR", "prototype_threshold": 0.45, "prototype_C": 100}

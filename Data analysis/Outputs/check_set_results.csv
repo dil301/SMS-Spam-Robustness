@@ -1,0 +1,15 @@
+model,class,group,messages,flagged_unwanted,error_rate
+Char TF-IDF + LR (benchmark),legitimate,alert,24,23,0.9583
+Char TF-IDF + LR (benchmark),legitimate,casual,16,3,0.1875
+Char TF-IDF + LR (benchmark),legitimate,otp,24,12,0.5
+Char TF-IDF + LR (benchmark),legitimate,service,18,10,0.5556
+Char TF-IDF + LR (benchmark),unwanted,delivery,6,6,0.0
+Char TF-IDF + LR (benchmark),unwanted,otp_phish,18,18,0.0
+Char TF-IDF + LR (benchmark),unwanted,prize,18,18,0.0
+Char + Word TF-IDF + LR (refined),legitimate,alert,24,1,0.0417
+Char + Word TF-IDF + LR (refined),legitimate,casual,16,0,0.0
+Char + Word TF-IDF + LR (refined),legitimate,otp,24,2,0.0833
+Char + Word TF-IDF + LR (refined),legitimate,service,18,0,0.0
+Char + Word TF-IDF + LR (refined),unwanted,delivery,6,6,0.0
+Char + Word TF-IDF + LR (refined),unwanted,otp_phish,18,18,0.0
+Char + Word TF-IDF + LR (refined),unwanted,prize,18,18,0.0

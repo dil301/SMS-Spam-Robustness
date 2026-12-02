@@ -1,0 +1,3 @@
+model,threshold,clean_macro_f1,clean_recall,clean_fpr,perturbed_macro_f1,perturbed_recall,perturbed_fpr,perturbed_asr,check_fpr,check_recall
+Char TF-IDF + LR (benchmark),0.5,0.9848,0.9779,0.0054,0.9795,0.9642,0.0061,0.015,0.5854,1.0
+Char + Word TF-IDF + LR (refined),0.45,0.9912,0.9706,0.0,0.9842,0.9632,0.003,0.0081,0.0366,1.0

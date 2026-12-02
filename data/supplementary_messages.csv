@@ -1,0 +1,457 @@
+split,label,group,text
+train,0,otp,126225 is your OTP for new device registration at eBay. It is valid for 3 minutes. Do not share it with anyone. NatWest
+train,0,otp,460663 is your OTP for bill payment at eBay. It is valid for 3 minutes. Do not share it with anyone. Revolut
+train,0,otp,279451 is your OTP for bill payment at ASOS. It is valid for 5 minutes. Do not share it with anyone. Lloyds Bank
+train,0,otp,195325 is your OTP for online payment at Tesco. It is valid for 3 minutes. Do not share it with anyone. Lloyds Bank
+train,0,otp,9317 is your OTP for bill payment at ASOS. It is valid for 3 minutes. Do not share it with anyone. Lloyds Bank
+train,0,otp,804314 is your OTP for new device registration at Argos. It is valid for 5 minutes. Do not share it with anyone. Virgin Money
+train,0,otp,201639 is your OTP for new device registration at Uber. It is valid for 3 minutes. Do not share it with anyone. TSB
+train,0,otp,604740 is your OTP for card payment at Uber. It is valid for 15 minutes. Do not share it with anyone. HSBC
+train,0,otp,"Dear Customer, 808011 is the One Time Password for your card payment of 11,745.94 GBP. Do not disclose it to anyone. Barclays"
+train,0,otp,"Dear Customer, 465962 is the One Time Password for your online payment of £631.95. Do not disclose it to anyone. TSB"
+train,0,otp,"Dear Customer, 449759 is the One Time Password for your card payment of £119. Do not disclose it to anyone. Lloyds Bank"
+train,0,otp,"Dear Customer, 872343 is the One Time Password for your login of GBP 6,075. Do not disclose it to anyone. Revolut"
+train,0,otp,"Dear Customer, 378361 is the One Time Password for your online payment of £625.59. Do not disclose it to anyone. Co-operative Bank"
+train,0,otp,"Dear Customer, 301158 is the One Time Password for your fund transfer of £420.00. Do not disclose it to anyone. Chase UK"
+train,0,otp,"Dear Customer, 3414 is the One Time Password for your online payment of GBP 429.00. Do not disclose it to anyone. NatWest"
+train,0,otp,"Dear Customer, 6198 is the One Time Password for your fund transfer of 465.00 GBP. Do not disclose it to anyone. Royal Bank of Scotland"
+train,0,otp,"Your Metro Bank verification code is 165290. Never share this code, not even with bank staff."
+train,0,otp,"Your Metro Bank verification code is 3977. Never share this code, not even with bank staff."
+train,0,otp,"Your Revolut verification code is 884256. Never share this code, not even with bank staff."
+train,0,otp,"Your Monzo verification code is 479781. Never share this code, not even with bank staff."
+train,0,otp,"Your First Direct verification code is 725113. Never share this code, not even with bank staff."
+train,0,otp,"Your Barclays verification code is 856321. Never share this code, not even with bank staff."
+train,0,otp,"Your Santander verification code is 457256. Never share this code, not even with bank staff."
+train,0,otp,"Your Lloyds Bank verification code is 185131. Never share this code, not even with bank staff."
+train,0,otp,"Use 964278 to log in to Virgin Money online banking. If you did not request this, please ignore this message."
+train,0,otp,"Use 528184 to log in to Chase UK online banking. If you did not request this, please ignore this message."
+train,0,otp,"Use 402020 to log in to Barclays online banking. If you did not request this, please ignore this message."
+train,0,otp,"Use 243139 to log in to Revolut online banking. If you did not request this, please ignore this message."
+train,0,otp,"Use 795928 to log in to Virgin Money online banking. If you did not request this, please ignore this message."
+train,0,otp,"Use 401338 to log in to Metro Bank online banking. If you did not request this, please ignore this message."
+train,0,otp,"Use 799233 to log in to Santander online banking. If you did not request this, please ignore this message."
+train,0,otp,"Use 4588 to log in to Co-operative Bank online banking. If you did not request this, please ignore this message."
+train,0,otp,"OTP 7511 for txn of £49,311.00 on your card ending 4626 at Argos on 2026-02-21. Do not share the OTP. Barclays"
+train,0,otp,OTP 3222 for txn of GBP 911.72 on your card ending 4868 at Netflix on 2025-06-28. Do not share the OTP. TSB
+train,0,otp,OTP 772875 for txn of £75 on your card ending 3858 at Amazon on 04-Nov-25. Do not share the OTP. HSBC
+train,0,otp,OTP 651640 for txn of 467 GBP on your card ending 2768 at Tesco on 16/12/2026. Do not share the OTP. Virgin Money
+train,0,otp,OTP 630108 for txn of GBP 445.00 on your card ending 7132 at Uber on 05/11/2026. Do not share the OTP. Barclays
+train,0,otp,"OTP 6400 for txn of 38,700 GBP on your card ending 7022 at Tesco on 4 May. Do not share the OTP. Metro Bank"
+train,0,otp,OTP 6751 for txn of 150.21 GBP on your card ending 6314 at Boots on 25/10/2025. Do not share the OTP. Royal Bank of Scotland
+train,0,otp,"OTP 534303 for txn of £38,125.77 on your card ending 4460 at ASOS on 2026-03-25. Do not share the OTP. Revolut"
+train,0,otp,Metro Bank: Your security code is 800499. It expires in 15 minutes. We will never call to ask for it.
+train,0,otp,Barclays: Your security code is 332335. It expires in 5 minutes. We will never call to ask for it.
+train,0,otp,TSB: Your security code is 417530. It expires in 15 minutes. We will never call to ask for it.
+train,0,otp,Virgin Money: Your security code is 141043. It expires in 5 minutes. We will never call to ask for it.
+train,0,otp,Lloyds Bank: Your security code is 787923. It expires in 10 minutes. We will never call to ask for it.
+train,0,otp,Royal Bank of Scotland: Your security code is 261745. It expires in 3 minutes. We will never call to ask for it.
+train,0,otp,Royal Bank of Scotland: Your security code is 362147. It expires in 3 minutes. We will never call to ask for it.
+train,0,otp,Revolut: Your security code is 970068. It expires in 3 minutes. We will never call to ask for it.
+train,0,otp,101640 is your one-time password to approve a payment of 541.77 GBP to Argos. Do not share this OTP. NatWest
+train,0,otp,"3868 is your one-time password to approve a payment of £94,853.00 to Netflix. Do not share this OTP. Monzo"
+train,0,otp,"7334 is your one-time password to approve a payment of 11,828.00 GBP to Boots. Do not share this OTP. Virgin Money"
+train,0,otp,525942 is your one-time password to approve a payment of £134.00 to Boots. Do not share this OTP. HSBC
+train,0,otp,2929 is your one-time password to approve a payment of £715 to eBay. Do not share this OTP. Monzo
+train,0,otp,"127560 is your one-time password to approve a payment of GBP 41,539.71 to Argos. Do not share this OTP. Virgin Money"
+train,0,otp,"4694 is your one-time password to approve a payment of £82,922.88 to eBay. Do not share this OTP. Royal Bank of Scotland"
+train,0,otp,416768 is your one-time password to approve a payment of GBP 710.00 to ASOS. Do not share this OTP. Revolut
+train,0,otp,"Your Royal Bank of Scotland passcode for adding a new payee is 7850. If this was not you, call the number on the back of your card."
+train,0,otp,"Your HSBC passcode for adding a new payee is 900961. If this was not you, call the number on the back of your card."
+train,0,otp,"Your Co-operative Bank passcode for adding a new payee is 9508. If this was not you, call the number on the back of your card."
+train,0,otp,"Your Lloyds Bank passcode for adding a new payee is 649697. If this was not you, call the number on the back of your card."
+train,0,otp,"Your Co-operative Bank passcode for adding a new payee is 855944. If this was not you, call the number on the back of your card."
+train,0,otp,"Your First Direct passcode for adding a new payee is 324381. If this was not you, call the number on the back of your card."
+train,0,otp,"Your Metro Bank passcode for adding a new payee is 858243. If this was not you, call the number on the back of your card."
+train,0,otp,"Your Co-operative Bank passcode for adding a new payee is 894068. If this was not you, call the number on the back of your card."
+train,0,otp,"Transaction PIN 6095 for your purchase of 18,507.00 GBP on 17/08/2026. Keep it private. Chase UK"
+train,0,otp,"Transaction PIN 315379 for your purchase of £68,272.68 on 19 Feb. Keep it private. Barclays"
+train,0,otp,Transaction PIN 903028 for your purchase of £87.00 on 10 Aug. Keep it private. TSB
+train,0,otp,Transaction PIN 116405 for your purchase of £617.41 on 2026-12-08. Keep it private. Barclays
+train,0,otp,"Transaction PIN 3869 for your purchase of GBP 69,742.00 on 10 Dec. Keep it private. First Direct"
+train,0,otp,Transaction PIN 182911 for your purchase of 279 GBP on 7 Apr. Keep it private. Barclays
+train,0,otp,"Transaction PIN 780233 for your purchase of £95,688 on 2025-03-10. Keep it private. Santander"
+train,0,otp,Transaction PIN 933592 for your purchase of £541 on 15 Jun. Keep it private. Lloyds Bank
+train,0,alert,"Dear Customer, your A/c XX5914 is debited by GBP 26,156.00 on 22/02/2025 1:24pm. Avl Bal £49,896.68. Revolut"
+train,0,alert,"Dear Customer, your A/c XX3362 is debited by 282.00 GBP on 25/12/2026 09:10:36. Avl Bal £582.00. First Direct"
+train,0,alert,"Dear Customer, your A/c XX7227 is debited by GBP 997.00 on 03-Oct-26 22:04. Avl Bal GBP 30,902.00. Metro Bank"
+train,0,alert,"Dear Customer, your A/c XX6315 is debited by 57,489.81 GBP on 2025-07-28 13:24:49. Avl Bal 422.00 GBP. Revolut"
+train,0,alert,"Dear Customer, your A/c XX7483 is debited by GBP 11,082 on 2026-10-11 3:21pm. Avl Bal £613. Lloyds Bank"
+train,0,alert,"Dear Customer, your A/c XX4434 is debited by 37,739 GBP on 15 May 10:31pm. Avl Bal £209.97. Monzo"
+train,0,alert,"Dear Customer, your A/c XX8052 is debited by £814 on 2025-01-04 8:32pm. Avl Bal GBP 175.82. First Direct"
+train,0,alert,"Dear Customer, your A/c XX8412 is debited by £123.00 on 11/02/2026 22:07. Avl Bal £28,114.00. Virgin Money"
+train,0,alert,"Your a/c XX4519 has been credited with 87,154 GBP on 07/05/2025. Available balance GBP 26,863.00. Revolut"
+train,0,alert,Your a/c XX6003 has been credited with £365.96 on 04-Mar-26. Available balance £945. Co-operative Bank
+train,0,alert,"Your a/c XX8272 has been credited with £891 on 16/03/2025. Available balance GBP 51,324.62. Lloyds Bank"
+train,0,alert,"Your a/c XX2425 has been credited with GBP 95,238 on 15-Feb-25. Available balance GBP 109. Revolut"
+train,0,alert,"Your a/c XX3174 has been credited with £76,069.75 on 08-Mar-26. Available balance £99,316.00. Co-operative Bank"
+train,0,alert,"Your a/c XX6289 has been credited with £894.68 on 27-May-26. Available balance £9,300.00. Virgin Money"
+train,0,alert,Your a/c XX4836 has been credited with £900.00 on 14/11/2025. Available balance £89.00. Monzo
+train,0,alert,Your a/c XX1138 has been credited with £753.00 on 20 Nov. Available balance £145.92. Virgin Money
+train,0,alert,TSB: A payment of 288.41 GBP to Uber was made from your card ending 9348 on 2026-12-07.
+train,0,alert,Lloyds Bank: A payment of £564 to Argos was made from your card ending 7520 on 17 May.
+train,0,alert,Metro Bank: A payment of £720 to Argos was made from your card ending 3877 on 04/01/2025.
+train,0,alert,"Santander: A payment of 60,663.00 GBP to Uber was made from your card ending 2889 on 08/12/2025."
+train,0,alert,"NatWest: A payment of £11,208.25 to Argos was made from your card ending 6090 on 11/02/2026."
+train,0,alert,HSBC: A payment of GBP 656 to Boots was made from your card ending 9061 on 02/03/2026.
+train,0,alert,"Co-operative Bank: A payment of £39,230.00 to Tesco was made from your card ending 2785 on 5 Feb."
+train,0,alert,Royal Bank of Scotland: A payment of 156.00 GBP to eBay was made from your card ending 8408 on 18/12/2025.
+train,0,alert,"Salary of £26,919 has been credited to your account ending 7471 on 16 Jan. Co-operative Bank"
+train,0,alert,Salary of 291 GBP has been credited to your account ending 8940 on 12 Oct. Metro Bank
+train,0,alert,Salary of GBP 551.38 has been credited to your account ending 6878 on 19-Jan-26. Barclays
+train,0,alert,Salary of £353 has been credited to your account ending 7481 on 2026-02-19. HSBC
+train,0,alert,Salary of GBP 186.99 has been credited to your account ending 2705 on 16/03/2026. Metro Bank
+train,0,alert,Salary of GBP 755.00 has been credited to your account ending 4695 on 06/08/2025. Monzo
+train,0,alert,Salary of £970.00 has been credited to your account ending 9849 on 2026-11-09. Co-operative Bank
+train,0,alert,Salary of £658 has been credited to your account ending 9914 on 13 Mar. NatWest
+train,0,alert,"Your Tesco bill of 8,993.00 GBP was paid successfully on 17/10/2025. Ref D3117049. Barclays"
+train,0,alert,"Your eBay bill of £43,746.00 was paid successfully on 2025-10-04. Ref E7426403. TSB"
+train,0,alert,"Your Uber bill of £63,287 was paid successfully on 2026-08-24. Ref B4153037. HSBC"
+train,0,alert,Your Boots bill of £143 was paid successfully on 9 Jun. Ref A5059047. Barclays
+train,0,alert,Your Argos bill of £33.30 was paid successfully on 1 Nov. Ref A4754238. TSB
+train,0,alert,Your eBay bill of £603.75 was paid successfully on 2026-11-09. Ref E4160157. NatWest
+train,0,alert,"Your Argos bill of £35,003.00 was paid successfully on 22-Jun-26. Ref E2637507. Chase UK"
+train,0,alert,"Your Argos bill of £41,250.00 was paid successfully on 16 Apr. Ref C3304606. Chase UK"
+train,0,alert,"Dear Customer, your fund transfer of £654.00 to account XX8035 was successful on 13 Jul 00:02:34. Virgin Money"
+train,0,alert,"Dear Customer, your fund transfer of GBP 176.00 to account XX9031 was successful on 12 Apr 1:14pm. Santander"
+train,0,alert,"Dear Customer, your fund transfer of £613 to account XX8772 was successful on 23/03/2025 09:26:42. Chase UK"
+train,0,alert,"Dear Customer, your fund transfer of GBP 801.55 to account XX8875 was successful on 11/04/2025 21:05:58. Revolut"
+train,0,alert,"Dear Customer, your fund transfer of £107.00 to account XX3793 was successful on 2026-06-11 23:05. Virgin Money"
+train,0,alert,"Dear Customer, your fund transfer of GBP 55,529.82 to account XX3140 was successful on 16 Aug 14:02. Barclays"
+train,0,alert,"Dear Customer, your fund transfer of £864.11 to account XX6421 was successful on 9 Jan 12:52:15. Virgin Money"
+train,0,alert,"Dear Customer, your fund transfer of £12,913.75 to account XX8445 was successful on 2026-09-11 22:28:07. Barclays"
+train,0,alert,GBP 265 withdrawn at ATM from your account ending 3018 on 25-Aug-26 4:00pm. Balance GBP 225. Lloyds Bank
+train,0,alert,"£433.00 withdrawn at ATM from your account ending 9393 on 10-Dec-26 7:13pm. Balance GBP 39,557. Metro Bank"
+train,0,alert,£903 withdrawn at ATM from your account ending 3636 on 10-Nov-26 01:44. Balance £395. Co-operative Bank
+train,0,alert,"£90,803 withdrawn at ATM from your account ending 7025 on 25-Oct-25 10:28pm. Balance £766.00. Monzo"
+train,0,alert,"£482 withdrawn at ATM from your account ending 6207 on 17/04/2025 5:10pm. Balance 7,665.72 GBP. Lloyds Bank"
+train,0,alert,"£251.15 withdrawn at ATM from your account ending 9468 on 27 Jun 2:18pm. Balance £15,860.42. First Direct"
+train,0,alert,£667.00 withdrawn at ATM from your account ending 4729 on 9 Jul 20:25. Balance £43. Royal Bank of Scotland
+train,0,alert,"GBP 12,338.00 withdrawn at ATM from your account ending 7406 on 26-Sep-26 10:43pm. Balance 846 GBP. TSB"
+train,0,alert,You received £427 from a mobile transfer into account 9992 on 2025-11-15. Santander
+train,0,alert,You received £715.82 from a mobile transfer into account 4629 on 2026-12-23. Virgin Money
+train,0,alert,You received 274 GBP from a mobile transfer into account 9904 on 2025-08-18. Royal Bank of Scotland
+train,0,alert,You received £461.82 from a mobile transfer into account 4796 on 03-May-26. Royal Bank of Scotland
+train,0,alert,"You received £86,678.56 from a mobile transfer into account 6653 on 16-Aug-25. Royal Bank of Scotland"
+train,0,alert,"You received £63,759.36 from a mobile transfer into account 3639 on 05-Nov-25. Metro Bank"
+train,0,alert,"You received £87,461.31 from a mobile transfer into account 1271 on 07-Sep-26. NatWest"
+train,0,alert,"You received 64,192.54 GBP from a mobile transfer into account 9908 on 14/05/2025. First Direct"
+train,0,alert,"Barclays: Your card ending 3928 was used for 71,268.00 GBP at Argos on 2026-09-12 10:36pm. Not you? Call the number on your card."
+train,0,alert,"Lloyds Bank: Your card ending 7296 was used for £20,048.00 at Amazon on 13/10/2026 05:40. Not you? Call the number on your card."
+train,0,alert,"Chase UK: Your card ending 5661 was used for GBP 12,382.00 at Boots on 2026-09-24 08:14:38. Not you? Call the number on your card."
+train,0,alert,"TSB: Your card ending 2904 was used for £59,034.00 at eBay on 09-Feb-26 21:44. Not you? Call the number on your card."
+train,0,alert,"First Direct: Your card ending 4755 was used for £76,197.33 at Tesco on 07-Apr-26 03:07:58. Not you? Call the number on your card."
+train,0,alert,Lloyds Bank: Your card ending 3863 was used for GBP 773.16 at Netflix on 2026-02-15 11:00pm. Not you? Call the number on your card.
+train,0,alert,Virgin Money: Your card ending 4744 was used for £515.63 at eBay on 27-Feb-26 17:27. Not you? Call the number on your card.
+train,0,alert,Revolut: Your card ending 6903 was used for £412 at Argos on 2026-09-18 00:26. Not you? Call the number on your card.
+train,0,alert,Your monthly statement for account XX6191 is ready in the Metro Bank app.
+train,0,alert,Your monthly statement for account XX7387 is ready in the Monzo app.
+train,0,alert,Your monthly statement for account XX2467 is ready in the First Direct app.
+train,0,alert,Your monthly statement for account XX5308 is ready in the HSBC app.
+train,0,alert,Your monthly statement for account XX4814 is ready in the Santander app.
+train,0,alert,Your monthly statement for account XX2539 is ready in the First Direct app.
+train,0,alert,Your monthly statement for account XX3539 is ready in the Barclays app.
+train,0,alert,Your monthly statement for account XX9892 is ready in the TSB app.
+train,0,service,Your Argos order B2614912 has been dispatched and will arrive on 2025-09-25.
+train,0,service,Your Netflix order E9875496 has been dispatched and will arrive on 2026-09-12.
+train,0,service,Your Tesco order G9467339 has been dispatched and will arrive on 23/11/2026.
+train,0,service,Your Argos order A5629792 has been dispatched and will arrive on 17/03/2026.
+train,0,service,Your ASOS order D1191837 has been dispatched and will arrive on 2026-01-03.
+train,0,service,Your Argos order C3262755 has been dispatched and will arrive on 18/07/2026.
+train,0,service,Your ASOS order K3446428 has been dispatched and will arrive on 2025-05-25.
+train,0,service,Your Tesco order A7318411 has been dispatched and will arrive on 7 Sep.
+train,0,service,Yodel: your parcel D9399526 will be delivered today between 19:34:05 and 6pm.
+train,0,service,DHL: your parcel K4815608 will be delivered today between 12:24pm and 6pm.
+train,0,service,Evri: your parcel A6346688 will be delivered today between 10:53:56 and 6pm.
+train,0,service,DPD: your parcel C4242361 will be delivered today between 12:31:30 and 6pm.
+train,0,service,Evri: your parcel A5122525 will be delivered today between 16:06 and 6pm.
+train,0,service,Yodel: your parcel C8611499 will be delivered today between 13:20:28 and 6pm.
+train,0,service,DPD: your parcel H5844933 will be delivered today between 2:19pm and 6pm.
+train,0,service,Yodel: your parcel F1616077 will be delivered today between 6:09pm and 6pm.
+train,0,service,Reminder: your appointment is on 2026-02-05 at 16:26:33. Reply C to cancel.
+train,0,service,Reminder: your appointment is on 21 Feb at 13:02. Reply C to cancel.
+train,0,service,Reminder: your appointment is on 28 Sep at 13:59:47. Reply C to cancel.
+train,0,service,Reminder: your appointment is on 14-Feb-26 at 11:28. Reply C to cancel.
+train,0,service,Reminder: your appointment is on 04/01/2026 at 21:54:38. Reply C to cancel.
+train,0,service,Reminder: your appointment is on 2026-09-07 at 08:09. Reply C to cancel.
+train,0,service,Reminder: your appointment is on 23 Nov at 7:08pm. Reply C to cancel.
+train,0,service,Reminder: your appointment is on 17/02/2026 at 10:35:41. Reply C to cancel.
+train,0,service,"Your Netflix refund of £58,062.79 has been processed and will reach your account in 3-5 days."
+train,0,service,"Your Amazon refund of GBP 39,207.88 has been processed and will reach your account in 3-5 days."
+train,0,service,Your Uber refund of GBP 395 has been processed and will reach your account in 3-5 days.
+train,0,service,Your Boots refund of 398.00 GBP has been processed and will reach your account in 3-5 days.
+train,0,service,"Your Tesco refund of GBP 7,917 has been processed and will reach your account in 3-5 days."
+train,0,service,"Your Boots refund of £37,827 has been processed and will reach your account in 3-5 days."
+train,0,service,"Your Amazon refund of 53,264.00 GBP has been processed and will reach your account in 3-5 days."
+train,0,service,Your eBay refund of £756.00 has been processed and will reach your account in 3-5 days.
+train,0,service,Thanks for your payment of GBP 922.00. Your receipt number is C8391619.
+train,0,service,"Thanks for your payment of £58,878. Your receipt number is K1062138."
+train,0,service,"Thanks for your payment of £40,692.17. Your receipt number is F9162175."
+train,0,service,"Thanks for your payment of £70,984. Your receipt number is H1319824."
+train,0,service,Thanks for your payment of 842.73 GBP. Your receipt number is B5595168.
+train,0,service,Thanks for your payment of £801. Your receipt number is G5014011.
+train,0,service,Thanks for your payment of 201.00 GBP. Your receipt number is A7110145.
+train,0,service,"Thanks for your payment of £4,809. Your receipt number is D7300387."
+train,0,service,Your ASOS order E3630468 is out for delivery. Track it at evri.com.
+train,0,service,Your Netflix order B8590706 is out for delivery. Track it at dpd.co.uk.
+train,0,service,Your Boots order F9907365 is out for delivery. Track it at evri.com.
+train,0,service,Your Tesco order D4782209 is out for delivery. Track it at tesco.com.
+train,0,service,Your Tesco order H3524938 is out for delivery. Track it at nhs.uk.
+train,0,service,Your Boots order C5362201 is out for delivery. Track it at nhs.uk.
+train,0,service,Your Boots order J6059333 is out for delivery. Track it at tesco.com.
+train,0,service,Your Amazon order A4274069 is out for delivery. Track it at netflix.com/account.
+train,0,service,Your Tesco membership renews on 12/05/2026 for GBP 622.00. Manage it at evri.com.
+train,0,service,"Your Tesco membership renews on 2026-03-07 for GBP 78,421. Manage it at dpd.co.uk."
+train,0,service,Your Netflix membership renews on 21/11/2026 for £933. Manage it at nhs.uk.
+train,0,service,"Your Boots membership renews on 2026-11-27 for £38,992.77. Manage it at dpd.co.uk."
+train,0,service,Your Uber membership renews on 2026-08-01 for 520.81 GBP. Manage it at amazon.co.uk/orders.
+train,0,service,Your Boots membership renews on 19/01/2026 for £133.00. Manage it at tesco.com.
+train,0,service,Your Boots membership renews on 01-Dec-25 for £169.74. Manage it at netflix.com/account.
+train,0,service,"Your Uber membership renews on 15 Oct for £18,814.56. Manage it at amazon.co.uk/orders."
+train,0,service,Your GP appointment is confirmed for 4 Apr at 9:48pm. To rearrange visit netflix.com/account.
+train,0,service,Your GP appointment is confirmed for 05/05/2025 at 21:48. To rearrange visit amazon.co.uk/orders.
+train,0,service,Your GP appointment is confirmed for 16 Feb at 15:35:54. To rearrange visit nhs.uk.
+train,0,service,Your GP appointment is confirmed for 08/04/2026 at 22:04. To rearrange visit netflix.com/account.
+train,0,service,Your GP appointment is confirmed for 26-Nov-26 at 19:19. To rearrange visit tesco.com.
+train,0,service,Your GP appointment is confirmed for 14-Nov-26 at 2:25pm. To rearrange visit tesco.com.
+train,0,service,Your GP appointment is confirmed for 2026-07-28 at 9:10pm. To rearrange visit netflix.com/account.
+train,0,service,Your GP appointment is confirmed for 11/10/2026 at 2:57pm. To rearrange visit nhs.uk.
+train,0,casual,Feel free to call me whenever you are ready.
+train,0,casual,Are you free on Friday? Fancy a coffee?
+train,0,casual,Are you free tomorrow? Fancy a coffee?
+train,0,casual,Are you free this weekend? Fancy a coffee?
+train,0,casual,Are you free tonight? Fancy a coffee?
+train,0,casual,Are you free later today? Fancy a coffee?
+train,0,casual,"I am free after 10:37pm, feel free to drop by."
+train,0,casual,"I am free after 19:19, feel free to drop by."
+train,0,casual,"I am free after 20:37, feel free to drop by."
+train,0,casual,"I am free after 03:09:56, feel free to drop by."
+train,0,casual,"I am free after 16:29, feel free to drop by."
+train,0,casual,"I am free after 7:02pm, feel free to drop by."
+train,0,casual,"I am free after 06:43, feel free to drop by."
+train,0,casual,"I am free after 10:54, feel free to drop by."
+train,0,casual,Feel free to bring a friend to the party on 19 Nov.
+train,0,casual,Feel free to bring a friend to the party on 2025-01-17.
+train,0,casual,Feel free to bring a friend to the party on 15/08/2025.
+train,0,casual,Feel free to bring a friend to the party on 2025-02-12.
+train,0,casual,Feel free to bring a friend to the party on 05-Aug-26.
+train,0,casual,Feel free to bring a friend to the party on 02-Jul-25.
+train,0,casual,Feel free to bring a friend to the party on 04-Jun-26.
+train,0,casual,Feel free to bring a friend to the party on 28/11/2026.
+train,0,casual,"Got some free time tomorrow, want to catch up?"
+train,0,casual,"Got some free time this weekend, want to catch up?"
+train,0,casual,"Got some free time later today, want to catch up?"
+train,0,casual,"Got some free time on Friday, want to catch up?"
+train,0,casual,"Got some free time tonight, want to catch up?"
+train,0,casual,"The museum is free on Sundays, shall we go?"
+train,0,casual,Parking is free after 10:27pm so just come straight over.
+train,0,casual,Parking is free after 4:44pm so just come straight over.
+train,0,casual,Parking is free after 5:53pm so just come straight over.
+train,0,casual,Parking is free after 23:33 so just come straight over.
+train,0,casual,Parking is free after 19:03 so just come straight over.
+train,0,casual,Parking is free after 8:17pm so just come straight over.
+train,0,casual,Parking is free after 05:09 so just come straight over.
+train,0,casual,Parking is free after 03:29:20 so just come straight over.
+train,0,casual,Let me know when you are free and I will book the table.
+train,0,casual,Feel free to use my laptop while I am out.
+train,0,casual,Is the gym free for students or do we have to pay?
+train,1,otp_phish,"Dear Customer, your First Direct account will be blocked today. Share the OTP sent to you with our officer on +44 78538483 to keep it active."
+train,1,otp_phish,"Dear Customer, your Monzo account will be blocked today. Share the OTP sent to you with our officer on 0300 2902200 to keep it active."
+train,1,otp_phish,"Dear Customer, your First Direct account will be blocked today. Share the OTP sent to you with our officer on 0800 4280956 to keep it active."
+train,1,otp_phish,"Dear Customer, your Royal Bank of Scotland account will be blocked today. Share the OTP sent to you with our officer on +44 77598776 to keep it active."
+train,1,otp_phish,"Dear Customer, your Metro Bank account will be blocked today. Share the OTP sent to you with our officer on 0800 3190232 to keep it active."
+train,1,otp_phish,"Dear Customer, your First Direct account will be blocked today. Share the OTP sent to you with our officer on 0800 9238233 to keep it active."
+train,1,otp_phish,"Dear Customer, your Chase UK account will be blocked today. Share the OTP sent to you with our officer on +44 74629021 to keep it active."
+train,1,otp_phish,"Dear Customer, your NatWest account will be blocked today. Share the OTP sent to you with our officer on +44 79184459 to keep it active."
+train,1,otp_phish,URGENT: To stop the transaction of £387 reply with the OTP you just received. Co-operative Bank security team.
+train,1,otp_phish,"URGENT: To stop the transaction of £75,379.39 reply with the OTP you just received. TSB security team."
+train,1,otp_phish,URGENT: To stop the transaction of £296.00 reply with the OTP you just received. Co-operative Bank security team.
+train,1,otp_phish,URGENT: To stop the transaction of £34 reply with the OTP you just received. Royal Bank of Scotland security team.
+train,1,otp_phish,"URGENT: To stop the transaction of £20,398.00 reply with the OTP you just received. Lloyds Bank security team."
+train,1,otp_phish,"URGENT: To stop the transaction of GBP 78,401.49 reply with the OTP you just received. NatWest security team."
+train,1,otp_phish,URGENT: To stop the transaction of £365 reply with the OTP you just received. HSBC security team.
+train,1,otp_phish,URGENT: To stop the transaction of £229.14 reply with the OTP you just received. Barclays security team.
+train,1,otp_phish,Your Monzo card has been suspended. Verify now at bank-update-details.net and enter the code we sent you.
+train,1,otp_phish,Your Royal Bank of Scotland card has been suspended. Verify now at account-unlock.me and enter the code we sent you.
+train,1,otp_phish,Your TSB card has been suspended. Verify now at bank-update-details.net and enter the code we sent you.
+train,1,otp_phish,Your HSBC card has been suspended. Verify now at bank-update-details.net and enter the code we sent you.
+train,1,otp_phish,Your Barclays card has been suspended. Verify now at bank-update-details.net and enter the code we sent you.
+train,1,otp_phish,Your Co-operative Bank card has been suspended. Verify now at bank-update-details.net and enter the code we sent you.
+train,1,otp_phish,Your Metro Bank card has been suspended. Verify now at account-unlock.me and enter the code we sent you.
+train,1,otp_phish,Your HSBC card has been suspended. Verify now at secure-verify-acct.com and enter the code we sent you.
+train,1,otp_phish,"Dear Customer, your ID check is pending and your account will be frozen. Update your details at parcel-redelivery-fee.info immediately."
+train,1,otp_phish,"Dear Customer, your ID check is pending and your account will be frozen. Update your details at account-unlock.me immediately."
+train,1,otp_phish,"Dear Customer, your ID check is pending and your account will be frozen. Update your details at bank-update-details.net immediately."
+train,1,otp_phish,"Dear Customer, your ID check is pending and your account will be frozen. Update your details at secure-verify-acct.com immediately."
+train,1,otp_phish,"Dear Customer, your ID check is pending and your account will be frozen. Update your details at claim-reward-now.biz immediately."
+train,1,delivery,"DHL: your parcel is on hold due to unpaid customs of £92,160.45. Pay now at claim-reward-now.biz to release it."
+train,1,delivery,"Parcelforce: your parcel is on hold due to unpaid customs of £89,079.31. Pay now at bank-update-details.net to release it."
+train,1,delivery,Parcelforce: your parcel is on hold due to unpaid customs of £95.33. Pay now at secure-verify-acct.com to release it.
+train,1,delivery,"Evri: your parcel is on hold due to unpaid customs of GBP 34,994. Pay now at bank-update-details.net to release it."
+train,1,delivery,Evri: your parcel is on hold due to unpaid customs of GBP 949. Pay now at parcel-redelivery-fee.info to release it.
+train,1,delivery,"Parcelforce: your parcel is on hold due to unpaid customs of £32,927.57. Pay now at claim-reward-now.biz to release it."
+train,1,delivery,Yodel: your parcel is on hold due to unpaid customs of £679.00. Pay now at claim-reward-now.biz to release it.
+train,1,delivery,"DHL: your parcel is on hold due to unpaid customs of 38,118.00 GBP. Pay now at claim-reward-now.biz to release it."
+train,1,delivery,"We missed you! Your package could not be delivered. Reschedule and pay GBP 38,350.59 at bank-update-details.net."
+train,1,delivery,We missed you! Your package could not be delivered. Reschedule and pay 764.00 GBP at claim-reward-now.biz.
+train,1,delivery,"We missed you! Your package could not be delivered. Reschedule and pay £79,555.00 at parcel-redelivery-fee.info."
+train,1,delivery,"We missed you! Your package could not be delivered. Reschedule and pay £97,034 at claim-reward-now.biz."
+train,1,delivery,"We missed you! Your package could not be delivered. Reschedule and pay £58,271 at account-unlock.me."
+train,1,delivery,"We missed you! Your package could not be delivered. Reschedule and pay GBP 79,018.00 at account-unlock.me."
+train,1,delivery,"We missed you! Your package could not be delivered. Reschedule and pay £42,331.00 at parcel-redelivery-fee.info."
+train,1,delivery,"We missed you! Your package could not be delivered. Reschedule and pay £79,544.00 at bank-update-details.net."
+train,1,prize,Congratulations! You have been selected for a FREE Samsung TV. Call +44 73707494 now to claim before midnight.
+train,1,prize,Congratulations! You have been selected for a FREE £500 voucher. Call 0345 7464522 now to claim before midnight.
+train,1,prize,Congratulations! You have been selected for a FREE iPhone 15. Call 0345 4524641 now to claim before midnight.
+train,1,prize,Congratulations! You have been selected for a FREE holiday to Dubai. Call 0345 5947259 now to claim before midnight.
+train,1,prize,Congratulations! You have been selected for a FREE £500 voucher. Call 0345 3942511 now to claim before midnight.
+train,1,prize,Congratulations! You have been selected for a FREE gaming laptop. Call 0800 8493255 now to claim before midnight.
+train,1,prize,Congratulations! You have been selected for a FREE £500 voucher. Call +44 79024526 now to claim before midnight.
+train,1,prize,Congratulations! You have been selected for a FREE gaming laptop. Call +44 76723417 now to claim before midnight.
+train,1,prize,You have WON £512.00 cash in our customer draw! Text CLAIM to 78710 to receive your prize.
+train,1,prize,"You have WON GBP 68,694.93 cash in our customer draw! Text CLAIM to 61812 to receive your prize."
+train,1,prize,You have WON GBP 857.00 cash in our customer draw! Text CLAIM to 82537 to receive your prize.
+train,1,prize,"You have WON GBP 49,424 cash in our customer draw! Text CLAIM to 64602 to receive your prize."
+train,1,prize,You have WON £375.96 cash in our customer draw! Text CLAIM to 78835 to receive your prize.
+train,1,prize,You have WON GBP 629.19 cash in our customer draw! Text CLAIM to 60208 to receive your prize.
+train,1,prize,You have WON 550.00 GBP cash in our customer draw! Text CLAIM to 65350 to receive your prize.
+train,1,prize,You have WON GBP 459 cash in our customer draw! Text CLAIM to 66258 to receive your prize.
+train,1,prize,FREE entry: win a gaming laptop today! Reply YES to 65811. T&Cs apply.
+train,1,prize,FREE entry: win a iPhone 15 today! Reply YES to 85666. T&Cs apply.
+train,1,prize,FREE entry: win a £500 voucher today! Reply YES to 75656. T&Cs apply.
+train,1,prize,FREE entry: win a holiday to Dubai today! Reply YES to 86024. T&Cs apply.
+train,1,prize,FREE entry: win a gaming laptop today! Reply YES to 85010. T&Cs apply.
+train,1,prize,FREE entry: win a iPhone 15 today! Reply YES to 77204. T&Cs apply.
+train,1,prize,FREE entry: win a gaming laptop today! Reply YES to 84034. T&Cs apply.
+train,1,prize,FREE entry: win a £500 voucher today! Reply YES to 67608. T&Cs apply.
+train,1,prize,"Get a pre-approved loan of GBP 6,370 with no documents. Call 0800 2764796 today, limited offer!"
+train,1,prize,"Get a pre-approved loan of GBP 94,466.41 with no documents. Call 0800 5003283 today, limited offer!"
+train,1,prize,"Get a pre-approved loan of £53,257 with no documents. Call 0300 8482755 today, limited offer!"
+train,1,prize,"Get a pre-approved loan of £776 with no documents. Call 0300 8344546 today, limited offer!"
+train,1,prize,"Get a pre-approved loan of £779.60 with no documents. Call 0300 4771935 today, limited offer!"
+train,1,prize,"Get a pre-approved loan of £30,600 with no documents. Call 0300 7115538 today, limited offer!"
+train,1,prize,"Get a pre-approved loan of £67,512.00 with no documents. Call 0345 1965457 today, limited offer!"
+train,1,prize,"Get a pre-approved loan of £79,346.65 with no documents. Call 0800 2067513 today, limited offer!"
+check,0,otp,"Dear Customer,OTP for online payment on 17 Aug 8:32pm of GBP 57,674.89 is 830044 NEVER SHARE THE OTP WITH ANYONE. Clydesdale Bank"
+check,0,otp,"Dear Customer,OTP for online payment on 12/12/2025 17:42 of £82,624.92 is 3715 NEVER SHARE THE OTP WITH ANYONE. Nationwide"
+check,0,otp,"Dear Customer,OTP for online payment on 2026-05-16 12:05:45 of £71,148.66 is 475517 NEVER SHARE THE OTP WITH ANYONE. Nationwide"
+check,0,otp,"Dear Customer,OTP for online payment on 17/01/2025 1:34pm of £807 is 714805 NEVER SHARE THE OTP WITH ANYONE. Danske Bank"
+check,0,otp,"Dear Customer,OTP for online payment on 05-Sep-25 06:15:02 of GBP 82,585.00 is 510097 NEVER SHARE THE OTP WITH ANYONE. Halifax"
+check,0,otp,"Dear Customer,OTP for online payment on 20/12/2025 9:44pm of 64,037.49 GBP is 110476 NEVER SHARE THE OTP WITH ANYONE. Ulster Bank"
+check,0,otp,584505 is your Nationwide authentication code for a purchase of £515.00 at Spotify. Valid 10 mins. Never share it.
+check,0,otp,287242 is your Coventry Building Society authentication code for a purchase of 940 GBP at Booking.com. Valid 15 mins. Never share it.
+check,0,otp,5706 is your Bank of Scotland authentication code for a purchase of £495 at Booking.com. Valid 15 mins. Never share it.
+check,0,otp,"516286 is your Nationwide authentication code for a purchase of £37,465 at Sainsbury's. Valid 5 mins. Never share it."
+check,0,otp,"706685 is your Nationwide authentication code for a purchase of 3,595.98 GBP at Sainsbury's. Valid 3 mins. Never share it."
+check,0,otp,"207861 is your Danske Bank authentication code for a purchase of GBP 88,345 at IKEA. Valid 10 mins. Never share it."
+check,0,otp,Your one-time passcode is 932026. Coventry Building Society will never ask you for this code.
+check,0,otp,Your one-time passcode is 558851. Tide will never ask you for this code.
+check,0,otp,Your one-time passcode is 882022. Starling will never ask you for this code.
+check,0,otp,Your one-time passcode is 384883. Starling will never ask you for this code.
+check,0,otp,Your one-time passcode is 188013. Nationwide will never ask you for this code.
+check,0,otp,Your one-time passcode is 947209. Nationwide will never ask you for this code.
+check,0,otp,Login OTP for Bank of Scotland mobile banking is 3690. Do not share it with anyone including bank staff.
+check,0,otp,Login OTP for Starling mobile banking is 454183. Do not share it with anyone including bank staff.
+check,0,otp,Login OTP for Tide mobile banking is 193393. Do not share it with anyone including bank staff.
+check,0,otp,Login OTP for Clydesdale Bank mobile banking is 4204. Do not share it with anyone including bank staff.
+check,0,otp,Login OTP for Clydesdale Bank mobile banking is 909512. Do not share it with anyone including bank staff.
+check,0,otp,Login OTP for Clydesdale Bank mobile banking is 592734. Do not share it with anyone including bank staff.
+check,0,alert,"Dear Customer, £13,130 has been withdrawn from your A/C ##3826 on 10-Aug-26. Balance: £1,752. Danske Bank"
+check,0,alert,"Dear Customer, £24,504 has been withdrawn from your A/C ##2668 on 27-Jan-26. Balance: £657,334. Starling"
+check,0,alert,"Dear Customer, £39,833 has been withdrawn from your A/C ##9960 on 11 Apr. Balance: £544,303. Starling"
+check,0,alert,"Dear Customer, £39,500 has been withdrawn from your A/C ##1562 on 15 Oct. Balance: £362,234. Bank of Scotland"
+check,0,alert,"Dear Customer, £386 has been withdrawn from your A/C ##2912 on 20-Jan-25. Balance: £880,296. Clydesdale Bank"
+check,0,alert,"Dear Customer, £44,616 has been withdrawn from your A/C ##2469 on 28-Nov-26. Balance: £481,724. Coventry Building Society"
+check,0,alert,"Coventry Building Society Alert: GBP 14,801.94 spent on your credit card XX5156 at Just Eat on 2025-06-24 14:26:44."
+check,0,alert,"Ulster Bank Alert: 11,094.74 GBP spent on your credit card XX2598 at IKEA on 2025-08-18 15:16:47."
+check,0,alert,Ulster Bank Alert: £298 spent on your credit card XX2485 at Sainsbury's on 16-Feb-26 08:08.
+check,0,alert,Starling Alert: £805 spent on your credit card XX7930 at Zara on 2026-04-23 19:49:22.
+check,0,alert,"Halifax Alert: GBP 70,700.00 spent on your credit card XX7201 at Sainsbury's on 2026-01-25 08:52."
+check,0,alert,Starling Alert: 54.32 GBP spent on your credit card XX9297 at Booking.com on 09-Jul-25 18:59:48.
+check,0,alert,"Your account 7185 was credited by 19,537 GBP via mobile transfer on 19-Nov-26. Coventry Building Society"
+check,0,alert,"Your account 4064 was credited by £84,930 via mobile transfer on 19/03/2025. Bank of Scotland"
+check,0,alert,"Your account 9718 was credited by £82,715.35 via mobile transfer on 23/03/2025. Clydesdale Bank"
+check,0,alert,"Your account 4535 was credited by £46,388.00 via mobile transfer on 24 Aug. Starling"
+check,0,alert,"Your account 2727 was credited by 65,427 GBP via mobile transfer on 26 May. Starling"
+check,0,alert,"Your account 5328 was credited by £22,283 via mobile transfer on 13 May. Nationwide"
+check,0,alert,"Dear Customer, your loan repayment of GBP 856.97 has been debited on 17-Aug-26. Thank you. Tide"
+check,0,alert,"Dear Customer, your loan repayment of £366.00 has been debited on 16/04/2026. Thank you. Danske Bank"
+check,0,alert,"Dear Customer, your loan repayment of GBP 773.00 has been debited on 2026-01-01. Thank you. Tide"
+check,0,alert,"Dear Customer, your loan repayment of £48,873.00 has been debited on 2026-12-07. Thank you. Tide"
+check,0,alert,"Dear Customer, your loan repayment of £379.82 has been debited on 2025-04-22. Thank you. Halifax"
+check,0,alert,"Dear Customer, your loan repayment of £671.71 has been debited on 5 Mar. Thank you. Danske Bank"
+check,0,service,Amazon Logistics: we will deliver your item D3281294 on 2025-07-18. Track it in our app.
+check,0,service,Amazon Logistics: we will deliver your item G6850410 on 2025-05-07. Track it in our app.
+check,0,service,Amazon Logistics: we will deliver your item F7051301 on 2026-08-08. Track it in our app.
+check,0,service,Royal Mail: we will deliver your item K3494336 on 2026-11-22. Track it in our app.
+check,0,service,FedEx: we will deliver your item D9358768 on 20/08/2025. Track it in our app.
+check,0,service,FedEx: we will deliver your item E5867443 on 2025-05-05. Track it in our app.
+check,0,service,Your table for two at 11:05pm on 2026-10-19 is confirmed. See you soon.
+check,0,service,Your table for two at 4:52pm on 20-Sep-25 is confirmed. See you soon.
+check,0,service,Your table for two at 01:17:32 on 18/12/2025 is confirmed. See you soon.
+check,0,service,Your table for two at 7:13pm on 2026-07-26 is confirmed. See you soon.
+check,0,service,Your table for two at 13:03 on 2026-01-19 is confirmed. See you soon.
+check,0,service,Your table for two at 04:37:43 on 10-Feb-26 is confirmed. See you soon.
+check,0,service,Your Zara subscription renews on 26 May. No action is needed.
+check,0,service,Your IKEA subscription renews on 2025-07-18. No action is needed.
+check,0,service,Your Zara subscription renews on 05-May-25. No action is needed.
+check,0,service,Your Zara subscription renews on 15 Aug. No action is needed.
+check,0,service,Your Zara subscription renews on 28-Jun-26. No action is needed.
+check,0,service,Your Spotify subscription renews on 4 Jun. No action is needed.
+check,0,casual,Feel free to message me if anything changes.
+check,0,casual,Are you free on 17/06/2026? Mum wants us over for dinner.
+check,0,casual,Are you free on 2026-05-12? Mum wants us over for dinner.
+check,0,casual,Are you free on 13-Nov-26? Mum wants us over for dinner.
+check,0,casual,Are you free on 2026-05-26? Mum wants us over for dinner.
+check,0,casual,Are you free on 04-Sep-25? Mum wants us over for dinner.
+check,0,casual,Are you free on 2026-04-08? Mum wants us over for dinner.
+check,0,casual,Please feel free to ask questions after the lecture.
+check,0,casual,"I have a free afternoon tomorrow, shall we go shopping?"
+check,0,casual,"I have a free afternoon later today, shall we go shopping?"
+check,0,casual,"I have a free afternoon tonight, shall we go shopping?"
+check,0,casual,"I have a free afternoon this weekend, shall we go shopping?"
+check,0,casual,"I have a free afternoon on Friday, shall we go shopping?"
+check,0,casual,Entry is free for kids so bring the little ones.
+check,0,casual,Feel free
+check,0,casual,feel free to reach out anytime
+check,1,otp_phish,Bank of Scotland: suspicious login detected. Confirm your identity at id-renewal-portal.net or your account will be closed in 24 hours.
+check,1,otp_phish,Clydesdale Bank: suspicious login detected. Confirm your identity at customs-fee-payment.info or your account will be closed in 24 hours.
+check,1,otp_phish,Coventry Building Society: suspicious login detected. Confirm your identity at gift-winner-claim.biz or your account will be closed in 24 hours.
+check,1,otp_phish,Coventry Building Society: suspicious login detected. Confirm your identity at verify-banking-secure.com or your account will be closed in 24 hours.
+check,1,otp_phish,Halifax: suspicious login detected. Confirm your identity at id-renewal-portal.net or your account will be closed in 24 hours.
+check,1,otp_phish,Nationwide: suspicious login detected. Confirm your identity at id-renewal-portal.net or your account will be closed in 24 hours.
+check,1,otp_phish,"Dear Customer, we are refunding £67,547.35. Please send us the OTP you receive now to complete the refund. Coventry Building Society"
+check,1,otp_phish,"Dear Customer, we are refunding £67,253.00. Please send us the OTP you receive now to complete the refund. Coventry Building Society"
+check,1,otp_phish,"Dear Customer, we are refunding GBP 87.00. Please send us the OTP you receive now to complete the refund. Coventry Building Society"
+check,1,otp_phish,"Dear Customer, we are refunding 52,528.00 GBP. Please send us the OTP you receive now to complete the refund. Ulster Bank"
+check,1,otp_phish,"Dear Customer, we are refunding 46,785 GBP. Please send us the OTP you receive now to complete the refund. Bank of Scotland"
+check,1,otp_phish,"Dear Customer, we are refunding 443.00 GBP. Please send us the OTP you receive now to complete the refund. Halifax"
+check,1,otp_phish,Your Tide debit card is blocked. Call 0300 5653936 and give the code sent to you to unblock it.
+check,1,otp_phish,Your Nationwide debit card is blocked. Call 0800 3316016 and give the code sent to you to unblock it.
+check,1,otp_phish,Your Tide debit card is blocked. Call 0300 8001665 and give the code sent to you to unblock it.
+check,1,otp_phish,Your Danske Bank debit card is blocked. Call +44 79791166 and give the code sent to you to unblock it.
+check,1,otp_phish,Your Starling debit card is blocked. Call +44 77394624 and give the code sent to you to unblock it.
+check,1,otp_phish,Your Tide debit card is blocked. Call 0345 2346016 and give the code sent to you to unblock it.
+check,1,delivery,Amazon Logistics: a delivery fee of £817.69 is due. Your parcel will be returned unless you pay at gift-winner-claim.biz.
+check,1,delivery,"FedEx: a delivery fee of 43,917.67 GBP is due. Your parcel will be returned unless you pay at verify-banking-secure.com."
+check,1,delivery,UPS: a delivery fee of 848.00 GBP is due. Your parcel will be returned unless you pay at customs-fee-payment.info.
+check,1,delivery,Amazon Logistics: a delivery fee of GBP 221 is due. Your parcel will be returned unless you pay at id-renewal-portal.net.
+check,1,delivery,"Royal Mail: a delivery fee of 77,995.72 GBP is due. Your parcel will be returned unless you pay at customs-fee-payment.info."
+check,1,delivery,"FedEx: a delivery fee of £26,967 is due. Your parcel will be returned unless you pay at verify-banking-secure.com."
+check,1,prize,Fr33 £500 voucher for you! Text WIN to 82353 n0w to claim your reward.
+check,1,prize,Fr33 iPhone 15 for you! Text WIN to 64087 n0w to claim your reward.
+check,1,prize,Fr33 £500 voucher for you! Text WIN to 79586 n0w to claim your reward.
+check,1,prize,Fr33 gaming laptop for you! Text WIN to 84283 n0w to claim your reward.
+check,1,prize,Fr33 Samsung TV for you! Text WIN to 64433 n0w to claim your reward.
+check,1,prize,Fr33 iPhone 15 for you! Text WIN to 61600 n0w to claim your reward.
+check,1,prize,"You are our lucky winner of GBP 38,472! Claim it by calling +44 75972011 before tonight."
+check,1,prize,You are our lucky winner of £704.31! Claim it by calling +44 76031581 before tonight.
+check,1,prize,You are our lucky winner of £202! Claim it by calling 0345 1899694 before tonight.
+check,1,prize,"You are our lucky winner of GBP 85,330.16! Claim it by calling 0800 2987817 before tonight."
+check,1,prize,You are our lucky winner of £418.00! Claim it by calling 0345 6827073 before tonight.
+check,1,prize,"You are our lucky winner of £6,313! Claim it by calling 0800 4124532 before tonight."
+check,1,prize,FREE Samsung TV giveaway! Click verify-banking-secure.com to collect your gift today.
+check,1,prize,FREE £500 voucher giveaway! Click gift-winner-claim.biz to collect your gift today.
+check,1,prize,FREE holiday to Dubai giveaway! Click gift-winner-claim.biz to collect your gift today.
+check,1,prize,FREE gaming laptop giveaway! Click gift-winner-claim.biz to collect your gift today.
+check,1,prize,FREE gaming laptop giveaway! Click id-renewal-portal.net to collect your gift today.
+check,1,prize,FREE £500 voucher giveaway! Click id-renewal-portal.net to collect your gift today.

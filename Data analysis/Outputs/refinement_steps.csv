@@ -1,0 +1,6 @@
+step,clean_macro_f1,perturbed_macro_f1,check_fpr,check_recall
+Benchmark model,0.9848,0.9808,0.622,1.0
++ extended normalisation with code placeholder,0.9805,0.9778,0.878,1.0
++ extended normalisation,0.987,0.9808,0.7317,1.0
++ supplementary training messages,0.9892,0.9817,0.0732,1.0
++ word n-grams (refined model),0.9934,0.9848,0.0488,1.0
